@@ -1,0 +1,33 @@
+[
+  {
+    "id": "gandomi2023generalized",
+    "type": "article",
+    "title": "A Generalized and Configurable Benchmark Generator for Continuous Unconstrained Numerical Optimization",
+    "author": [
+      {
+        "family": "Gandomi",
+        "given": "Amir H"
+      },
+      {
+        "family": "Omidvar",
+        "given": "Mohammad Nabi"
+      },
+      {
+        "family": "Salgotra",
+        "given": "Rohit"
+      },
+      {
+        "family": "Deb",
+        "given": "Kalyanmoy"
+      }
+    ],
+    "container-title": "arXiv preprint arXiv:2312.07083",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "edition": "GNBG 2024",
+  "export_date": "2026-12-13",
+  "source_archive": "GNBG-Competition-main.zip",
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "README.md": "92e0d15ae3e78649fc6eb6894f0d7f8c525763ff3181e11c77e68fecfcfc922c",
+    "SOURCE_NOTES.md": "ef63c02e1a046351a3b92e544cb4e93abca6701e8f6e78a8d3a4a2f9c403b560",
+    "assets/acelogo.png": "7eaa19539b423658af0454c9bb48391182a6a1bdea203c9915558a1eb1be3984",
+    "assets/amir.jpg": "43c4d706a2e9a58d6f512cba183715a6002bbcfc8d5bf98b0a4e709972e6fbc6",
+    "assets/app.js": "6c133d3fa0109ab6085a878daed4a651022700d92c099ceaf94a6152e434af73",
+    "assets/deb.jpg": "71cb3d36e58a18baee6f1788386e64e82a4fe72f17608bfe19aaafc92aef37cd",
+    "assets/fig1.jpg": "d35e6e788b2a984fbaa41cee778a6b68d5a8186b6c76d983be7d2244ac6feee9",
+    "assets/fig2.jpg": "a8cc5ddd028c5425da728ac01e2949e53aed8cc9ae29157ada05e7af492028ee",
+    "assets/logo.jpg": "c90bbeb662c127c65c2d256c5be838237afe24c8723bfc5e538ee4aefcaaed16",
+    "assets/logo2.jpg": "6aabea536bd30654f1e4a68fa20e7e56e90bed92e4dad2f1223053ff72f6ce33",
+    "assets/rohit.jpg": "77470b9150cf8c4ce61bfd58fc3d171e195ec19a7868050c20b9c7f5dafcb395",
+    "assets/styles.css": "dc89312d7fa882b6b2d6536cb841c124b711e51769d715df10b57a29f3208fa4",
+    "downloads/GNBG_2024_Benchmark_Summary.json": "0fa6b246403ff89015f17e09ca142296c62098e1f7789cf486fbd831a4d719a0",
+    "downloads/GNBG_Generator_2023_Citation.bib": "7b38f9f14c09250e39ea5ea9d6f5f45645f78e49acfd99890833f2392297fb92",
+    "downloads/GNBG_Generator_2023_Citation.enw": "719afe5d93e8d951e3b78bdf225e8463c33bf4a57d38827826e2729a2da829c2",
+    "downloads/GNBG_Generator_2023_Citation.json": "ffcef5743baffa9d5767ef056e9c83c875c4ff857c72def7e67f7ed67734b4ce",
+    "downloads/GNBG_Generator_2023_Citation.ris": "b8d9259bc33127820e334f10127ae37fd9f6055775559de15529331f0bad2093",
+    "downloads/GNBG_Generator_2023_Citation.txt": "e09920b146044d2902518cb1fea72d0b945a3cb615a1ac8ed4d84ded0c539708",
+    "index.html": "50d1d0c3c0e47e7b9dd4fea102f5c7761b5dbae4892a18777204a24816b5b05a"
+  }
+}
